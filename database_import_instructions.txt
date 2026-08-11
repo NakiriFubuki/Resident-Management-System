@@ -1,0 +1,16 @@
+Resident Management System - Database Import Instructions
+=========================================================
+
+Option 1 - Local XAMPP (with CREATE DATABASE permission):
+  Import database.sql (includes CREATE DATABASE + tables).
+
+Option 2 - cPanel (no CREATE DATABASE permission):
+  1. In cPanel MySQL, create database (e.g. resident_management_system), user, and grant privileges.
+  2. Open phpMyAdmin, select that database in the left panel.
+  3. Import database_tables_only.sql (tables only, no CREATE DATABASE).
+
+Both SQL files have no leading comments; the first line is executable. Copy/paste or import without comment-related errors.
+
+Password reset (email verification codes):
+  The database.sql / database_tables_only.sql files include the table password_reset_codes.
+  For password reset emails: run "composer install" in the project folder (PHPMailer), then set SMTP_* in config.local.php.

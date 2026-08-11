@@ -1,0 +1,207 @@
+/* Blue/white gradient, modern style */
+:root {
+    --blue-dark: #0d47a1;
+    --blue-mid: #1565c0;
+    --blue-primary: #1976d2;
+    --blue-light: #42a5f5;
+    --blue-pale: #e3f2fd;
+    --white: #ffffff;
+    --gray-50: #f8fafc;
+    --shadow: 0 4px 24px rgba(13, 71, 161, 0.12);
+    --shadow-lg: 0 8px 32px rgba(13, 71, 161, 0.15);
+    --radius: 12px;
+    --radius-lg: 16px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 35%, #e3f2fd 70%, #f8fafc 100%);
+    background-attachment: fixed;
+    color: #1e293b;
+    padding: 0;
+}
+
+/* Top navigation — User Manual link */
+.top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0.65rem 1.25rem;
+    background: rgba(13, 71, 161, 0.92);
+    color: #fff;
+    box-shadow: 0 2px 10px rgba(13, 71, 161, 0.25);
+}
+.top-nav-brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+}
+.top-nav-brand:hover { color: #e3f2fd; }
+.top-nav-links { display: flex; align-items: center; gap: 0.75rem; }
+.top-nav-link {
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    padding: 0.25rem 0.15rem;
+}
+.top-nav-link:hover { color: #bbdefb; }
+.top-nav-link.is-active {
+    text-decoration: none;
+    opacity: 0.95;
+    cursor: default;
+}
+
+.manual-page h1, .manual-page h2, .manual-page h3 {
+    color: var(--blue-dark);
+}
+.manual-page ol, .manual-page ul {
+    line-height: 1.65;
+}
+.manual-page a { color: var(--blue-primary); }
+
+/* Login / Register card */
+.auth-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.auth-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    padding: 2rem 2.5rem;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.auth-card h1, .auth-card h2, .auth-card h3 {
+    color: var(--blue-dark);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.auth-card .form-control {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    padding: 0.6rem 0.85rem;
+}
+.auth-card .form-control:focus {
+    border-color: var(--blue-primary);
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.2);
+}
+
+.auth-card .btn-primary {
+    background: linear-gradient(135deg, var(--blue-mid), var(--blue-primary));
+    border: none;
+    border-radius: 8px;
+    padding: 0.65rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(21, 101, 192, 0.35);
+}
+.auth-card .btn-primary:hover {
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue-mid));
+    box-shadow: 0 4px 12px rgba(13, 71, 161, 0.4);
+}
+
+.auth-card .btn-success {
+    background: linear-gradient(135deg, #0d47a1, #1976d2);
+    border: none;
+    border-radius: 8px;
+    padding: 0.65rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(21, 101, 192, 0.35);
+}
+.auth-card .btn-success:hover {
+    background: linear-gradient(135deg, #0a3d91, #1565c0);
+    box-shadow: 0 4px 12px rgba(13, 71, 161, 0.4);
+}
+
+.auth-card a { color: var(--blue-primary); font-weight: 500; }
+.auth-card a:hover { color: var(--blue-dark); }
+
+/* Dashboard layout */
+.dash-page {
+    flex: 1;
+    padding: 1.5rem 0;
+}
+
+.dash-header {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.dash-header h1, .dash-header h2 {
+    color: var(--blue-dark);
+    font-weight: 700;
+    margin: 0;
+    font-size: 1.35rem;
+}
+
+.dash-header .user-info { color: #475569; font-size: 0.95rem; }
+
+.dash-header .system-time-wrap {
+    font-size: 0.9rem;
+    color: #475569;
+    font-variant-numeric: tabular-nums;
+}
+.dash-header #system-time { color: var(--blue-dark); font-weight: 600; }
+
+.dash-header .btn-outline-danger {
+    border-radius: 8px;
+    font-weight: 500;
+    border: 2px solid #dc3545;
+    color: #dc3545;
+}
+.dash-header .btn-outline-danger:hover {
+    background: #dc3545;
+    color: #fff;
+}
+
+.dash-card {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.site-footer {
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    padding: 1rem 1rem 1.25rem;
+    color: #475569;
+    font-size: 0.85rem;
+}
+
+.site-footer p {
+    margin: 0 auto;
+    text-align: center;
+}

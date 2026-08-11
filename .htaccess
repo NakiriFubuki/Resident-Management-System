@@ -1,0 +1,4 @@
+# Resident Management System - Apache
+AddDefaultCharset UTF-8
+DirectoryIndex index.php
+# Note: some shared hosting (including iFastNet) may reject Options directives and return HTTP 500.

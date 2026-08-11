@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/
+*.tmp
+*.zip
+config.local.php
+docs/.chrome-profile*/
+tools/_screenshot_auth.php
+vendor/

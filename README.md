@@ -7,6 +7,14 @@ Manage residential visitor access with QR codes — register guests, scan check-
 
 ---
 
+## 🎬 **Project Demo Video**
+
+📺 Watch the full system demo (login, QR generation, visitor scan, history & user manual):
+
+👉 **[Watch on Google Drive](https://drive.google.com/file/d/1lwT5SH8-kY4ntOMQg_29c43pu279htqG/view?usp=sharing)**
+
+---
+
 ## ✨ **Features**
 
 - 🔐 **Role-based Access** — Admin / Security, Resident, and Visitor dashboards
